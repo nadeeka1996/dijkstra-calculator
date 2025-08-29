@@ -10,7 +10,7 @@ A simple web application to calculate the shortest path between two nodes using 
 1. **Clone or download the project** to your local machine:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/nadeeka1996/dijkstra-calculator.git
 ```
 
 Or download as ZIP and extract it.
@@ -18,7 +18,7 @@ Or download as ZIP and extract it.
 2. Navigate to the project folder:
 
 ```bash
-cd path/to/project-root
+cd dijkstra-calculator
 ```
 
 ---
